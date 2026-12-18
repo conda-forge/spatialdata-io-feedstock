@@ -1,5 +1,5 @@
 {% set name = "spatialdata-io" %}
-{% set version = "0.7.0" %}
+{% set version = "0.7.3" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/spatialdata_io-{{ version }}.tar.gz
-  sha256: be07ffdbf8f74aefd17d14a7e50fff08f2aa42f709d1f628da6b619b786d04b6
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/spatialdata_io-{{ version }}.tar.gz
+  sha256: 5fd1de37f40be025db94a3834126ecd17c5c01e26da824fb2e0a6cc2d5280e67
 
 build:
   noarch: python
